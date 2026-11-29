@@ -27,8 +27,10 @@ Pinwright isn't signed with an Apple or Microsoft certificate yet, so your compu
 
 ## What you need
 
-- A **[Replicate](https://replicate.com)** account and API token. Replicate runs the AI models; you pay them
-  directly for what you use (typically a few cents per article with images).
+- An API key from **one AI writing provider**: Replicate, OpenRouter, Google AI Studio (Gemini, has a free
+  tier), DeepSeek, Anthropic or OpenAI. You pay the provider directly for what you use.
+- For images, either an AI image provider (15 to choose from, including free options like Pollinations and
+  Cloudflare's daily allowance) or **free stock photos** from Pexels and Openverse.
 - Optional: a **WordPress** site to publish to, connected with an
   [Application Password](https://wordpress.org/documentation/article/application-passwords/) (no plugin needed).
 
@@ -36,7 +38,9 @@ Pinwright isn't signed with an Apple or Microsoft certificate yet, so your compu
 
 - **Bulk writing:** paste titles, click Generate All. Classic articles, numbered listicles, or articles from a
   YouTube video's captions.
-- **AI images:** a featured image plus in-text or per-item images, with your watermark if you like.
+- **Your choice of AI:** 6 writing providers and 15 image providers, with an optional backup that takes over
+  if one fails. Or use free stock photos with automatic credits.
+- **Images:** a featured image plus in-text or per-item images, with your watermark if you like.
 - **Library:** search, edit, regenerate any image, export HTML or copy as WordPress blocks.
 - **WordPress publishing:** drafts, instant publishing or scheduling, with categories, tags and images
   uploaded to your media library. Re-sending updates the same post.

@@ -14,13 +14,19 @@ local library and publishes them to WordPress. It also turns articles into Pinte
 
 ## 2. First-time setup
 
-1. **Replicate token.** Pinwright uses [Replicate](https://replicate.com) for all AI models.
-   Create a token at replicate.com/account/api-tokens, then paste it in
-   **Settings → API Configuration** and click **Save token**. It is saved only on your computer.
-   Keep some credit on your Replicate account; Replicate slows accounts down when the balance
-   is low or there is no payment method.
-2. **Models.** Pick a text model (GPT-5 Nano is cheap and good) and an image model.
-   The approximate price per image is shown next to each.
+1. **AI writing.** Under **Settings → AI Writing**, pick a provider and paste its API key:
+   Replicate, OpenRouter, Google AI Studio (Gemini, has a free tier), DeepSeek, Anthropic (Claude)
+   or OpenAI. Click **Get a key** next to the key field to open the provider's key page. Pick a
+   suggested model or type any model ID the provider offers. Keys are saved scrambled on your computer.
+2. **Images.** Under **Settings → Image Generation**, choose where images come from:
+   - **AI images:** pick one of 15 providers (Replicate, Cloudflare Workers AI, Kie.ai, Google Gemini,
+     OpenAI, Black Forest Labs, fal.ai, Runware, Stability AI, Ideogram, Recraft, Adobe Firefly,
+     Pollinations, ModelScope) and add its key. Pollinations works without a key (slowly).
+   - **Stock photos:** free real photos from Pexels (add a free Pexels key) and Openverse (no key).
+     Photo credits are added at the end of each article.
+   - **Stock, then AI:** a stock photo when one fits, otherwise an AI image.
+   **Backup provider (optional):** for writing and for images you can pick a second provider that
+   takes over automatically if the first one fails (bad key, no credit, outage).
 3. **WordPress (optional).** Under **Settings → WordPress Sites**, add your site:
    - **Application Password** (recommended, no plugin): in WordPress go to
      *Users → Profile → Application Passwords*, create one, and enter your username and that
@@ -102,9 +108,9 @@ private, and copy it along with the database if you move to another computer.
 
 | Message | What to do |
 |---|---|
-| “Replicate rejected the API token” | Create a new token and save it again. The queue stops on this error so it doesn't fail every article. |
-| “Replicate rate limit” | Pinwright waits and retries. Add credit or increase the pause between articles in Settings. |
-| “Replicate rejected the request (422)” | The model's inputs changed on Replicate. Try another model and report it. |
+| “… rejected the API key” | Create a new key at that provider and save it again (Settings → **Test key** checks it). The queue stops on this error unless a backup provider is set. |
+| “rate limit” | Pinwright waits and retries. Add credit, set a backup provider, or increase the pause between articles. |
+| “rejected the request” / “model not found” | Check the model ID, or pick one of the suggestions. Providers rename models over time. |
 | “Captions are turned off” | The video has no captions; paste a transcript instead. |
 | WordPress “refused the request (401/403)” | Re-check the Application Password or plugin key and that the user can publish posts. |
 | “too large for the site's upload limit (413)” | Raise the upload limit on your host, or use a lighter image model. |
