@@ -80,7 +80,14 @@ Every prompt is editable under **Settings**, with **Reset to default** and named
 **templates**. **Export** saves your preferences, custom prompts and templates to a JSON file
 (API keys and sites are never included); **Import** loads such a file on another computer.
 
-## 8. Where your data lives
+## 8. Help and updates
+
+- **Help & user guide** at the bottom of the sidebar opens this guide.
+- Pinwright checks once a day whether a new version is out and shows **Update available** in the
+  sidebar. Click it to open the download page; install the new version over the old one. Your articles
+  and settings are kept. Turn this off under **Settings → About & Privacy**.
+
+## 9. Where your data lives
 
 Everything stays on your computer:
 
@@ -91,7 +98,7 @@ Everything stays on your computer:
 WordPress keys are stored scrambled in the database with the key in `secret.key`; keep that file
 private, and copy it along with the database if you move to another computer.
 
-## 9. Troubleshooting
+## 10. Troubleshooting
 
 | Message | What to do |
 |---|---|
